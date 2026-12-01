@@ -43,6 +43,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0011-container-with-most-water) |
+| [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0334-increasing-triplet-subsequence) |
@@ -85,6 +86,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -93,6 +95,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1657-determine-if-two-strings-are-close](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -110,6 +113,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
 | [1657-determine-if-two-strings-are-close](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1657-determine-if-two-strings-are-close) |
 ## Stack
 |  |
@@ -192,4 +196,12 @@
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0700-search-in-a-binary-search-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
