@@ -56,6 +56,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1732-find-the-highest-altitude) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Greedy
 |  |
