@@ -29,6 +29,7 @@
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Euclidean Algorithm
 |  |
@@ -45,6 +46,7 @@
 | [0011-container-with-most-water](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0011-container-with-most-water) |
 | [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0334-increasing-triplet-subsequence) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -87,6 +89,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -96,6 +99,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1657-determine-if-two-strings-are-close](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -109,6 +113,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1004-max-consecutive-ones-iii) |
 ## Counting
 |  |
@@ -204,4 +209,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
