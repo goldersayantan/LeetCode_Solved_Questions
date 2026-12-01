@@ -46,6 +46,7 @@
 | [0238-product-of-array-except-self](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0334-increasing-triplet-subsequence) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0605-can-place-flowers](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0724-find-pivot-index) |
@@ -84,6 +85,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0001-two-sum) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -91,6 +93,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0442-find-all-duplicates-in-an-array](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1657-determine-if-two-strings-are-close](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/goldersayantan/LeetCode_Solved_Questions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sliding Window
